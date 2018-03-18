@@ -1,0 +1,1 @@
+Los tests de unidad se encuentran en el paquete "es.david.wumpus.element.test" dentro de la carpeta "unit_test".
